@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>12a</title>
+</head>
+<body>
+    <button class="js-start-btn" onclick="start()">Clicked me</button>
+    <!-- <br><br>
+    <button class="js-add-btn" onclick="addToCart()">Add to Cart</button> -->
+    <br>
+    <div class="js-cart-items"></div>
+    <script>
+        // const add = (a, b) => a + b;
+        // console.log(add(5, 3)); // Outputs: 8
+
+        // function start() {
+        //     const startBtn = document.querySelector('.js-start-btn');
+        //     if (startBtn.textContent === 'Start') {
+        //         startBtn.textContent = 'Processing...';
+        //         setTimeout(() => {
+        //             startBtn.textContent = 'Finished';
+        //         }, 1000);
+        //     } else {
+        //         startBtn.textContent = 'Start';
+        //     }
+        // }
+
+        function start() {
+            const startBtn = document.querySelector('.js-start-btn');
+            const greeting = document.querySelector('.js-cart-items');
+            const item = document.createElement('p');
+            item.textContent = 'Dmm';
+            greeting.appendChild(item);
+
+            setTimeout(() => {
+                greeting.removeChild(item);
+            }, 1000);
+        }
+
+        // function addToCart() {
+        //     const addBtn = document.querySelector('.js-add-btn');
+        //     const cartItems = document.querySelector('.js-cart-items');
+        //     const item = document.createElement('p');
+
+        //     item.textContent = 'Item added to cart';
+        //     cartItems.appendChild(item);
+        //     setTimeout(() => {
+        //         cartItems.removeChild(item);
+        //     }, 1000);
+        // }
+    </script>
+</body>
+</html>
